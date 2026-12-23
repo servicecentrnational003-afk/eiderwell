@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eiderwell Sleep Clinic. One night to find out why</title>
+<meta name="description" content="A private sleep clinic. Stay one night, and a doctor explains how you slept the next morning.">
+<meta name="theme-color" content="#1a1012">
+<link rel="canonical" href="https://servicecentrnational003-afk.github.io/eiderwell/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://servicecentrnational003-afk.github.io/eiderwell/"><meta property="og:title" content="Eiderwell, a sleep clinic site that lasts one night">
+<meta property="og:description" content="Wipe the rain off the window, turn off the lamp, hold your breath with a sleeping man. A concept by SFX Design Studio.">
+<meta property="og:image" content="https://servicecentrnational003-afk.github.io/eiderwell/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/afacadflux.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="bar"><a class="logo" href="#top">Eiderwell</a><span id="clock" aria-hidden="true">22:40</span>
+<nav aria-label="Main"><a href="#stay">The stay</a><a href="#morning">What we find</a><a href="#price">Prices</a></nav><a class="btn" href="#book">Book a night</a></header>
+<main id="main">
+
+<section class="hero full" id="top" data-t="22.6667"><img class="bg" src="img/evening.webp" alt="A quiet bedroom at dusk: a tall window, a linen bed and a lit lamp" width="1536" height="1024">
+<div class="say"><h1>One night to find&nbsp;out&nbsp;why</h1><p>A private sleep clinic. You stay over, we measure how you sleep, and a doctor explains it in the morning.</p></div>
+<button class="ghost" id="lamp" aria-pressed="true">Turn off the lamp</button></section>
+
+<section class="head full" id="thoughts" data-t="23.5"><img class="bg" src="img/drawer.webp" alt="A walnut bedside drawer, half open, with paper and a pencil beside it" width="1536" height="1024" loading="lazy">
+<div class="tx"><h2>23:30, and your head is still at work</h2><p>For lasting insomnia, guidelines recommend talking treatment before pills. One habit people learn here: write it down, shut it away, read it tomorrow.</p>
+<form id="add"><label for="th" class="vh">Add what keeps you up</label><input id="th" maxlength="42" placeholder="What keeps you up?" autocomplete="off"><button class="btn">Add</button></form>
+<button class="ghost" id="away">Put them all away</button><p id="quiet" role="status"></p></div>
+<div id="slips"></div></section>
+
+<section class="cloth" id="cloth" data-t="1.2"><div class="wrap two"><h2>Your evening shapes your night</h2><p>The lower the cloth lies, the deeper the sleep. Pick an evening and watch what it does. Then run your hand along it.</p></div>
+<div class="picks wrap" role="group" aria-label="Evenings to compare"><button data-n="0" aria-pressed="true">A quiet evening</button><button data-n="1" aria-pressed="false">Coffee at six</button><button data-n="2" aria-pressed="false">Wine with dinner</button><button data-n="3" aria-pressed="false">Phone until one</button></div>
+<div class="bed" id="bed"><p id="read" aria-live="polite"></p><canvas id="c-cloth" aria-hidden="true"></canvas><div class="hrs" aria-hidden="true"><span>23:00</span><span>01:00</span><span>03:00</span><span>05:00</span><span>07:00</span></div><b id="tip" aria-hidden="true"></b></div>
+<p class="fine wrap">An illustration of common patterns, not a measurement of yours.</p></section>
+
+<section class="breath full" id="breath" data-t="2.25"><img class="bg" src="img/sleeper.webp" alt="A man asleep on his back with small sensors on his forehead, chest and finger" width="1536" height="1024" loading="lazy">
+<canvas id="c-sig" aria-hidden="true"></canvas>
+<div class="tx"><h2>Hold your breath with him</h2><p id="b-say" role="status">Breathe in. Press and hold the button for as long as he stops breathing. Let go whenever you like.</p>
+<button class="btn big" id="hold">Press and hold</button></div><output id="secs" aria-hidden="true"></output></section>
+
+<section class="stay" id="stay" data-t="5"><div class="wrap"><h2>What happens while you sleep</h2>
+<ol id="rows">
+<li tabindex="0"><time>20:30</time><b>You arrive with a small bag</b><p>Your own room, your own pillow if you want it. Dinner is light and there is no television.</p></li>
+<li tabindex="0"><time>21:45</time><b>The sensors go on</b><p>Forehead, chest, finger. They are soft and they do not beep. You can still turn over.</p></li>
+<li tabindex="0"><time>23:00</time><b>You turn off the lamp yourself</b><p>Nobody tells you when. If you usually read until one, read until one.</p></li>
+<li tabindex="0"><time>03:10</time><b>Someone is awake next door</b><p>A technician follows the signals all night, so you do not have to think about them.</p></li>
+<li tabindex="0"><time>07:00</time><b>Daylight, then coffee</b><p>The curtains open and the sensors come off in five minutes.</p></li>
+</ol></div></section>
+
+<section class="curt full" id="curtain" data-t="6.95"><img class="bg" src="img/dawn.webp" alt="The same bedroom at sunrise, with window-shaped light on the wall" width="1536" height="1024" loading="lazy">
+<button class="btn big" id="open">Open the curtain</button></section>
+
+<section class="day morning" id="morning" data-t="8"><div class="sun" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="wrap">
+<div class="doc"><img src="img/doctor.webp" alt="A doctor in a rust cardigan listens to a patient by a bright window" width="1536" height="1024" loading="lazy"><div><h2>By nine you know what it is</h2><p>A doctor goes through your night with you, hour by hour, and writes down what to do next in words you can use.</p></div></div>
+<dl id="find">
+<div><dt>Insomnia</dt><dd>You can’t fall asleep, or you wake at four and stay awake. It is treated with a few weeks of guided talking and new habits.</dd></div>
+<div><dt>Sleep apnea</dt><dd>Breathing keeps stopping. You rarely remember it, but you are tired by noon. There are masks, mouthpieces and, for some, surgery.</dd></div>
+<div><dt>Restless legs</dt><dd>An urge to move that starts when you lie down. Sometimes a blood test for iron explains it.</dd></div>
+<div><dt>A shifted clock</dt><dd>You sleep well, only at the wrong hours. Light at the right time of day moves it back.</dd></div>
+</dl></div></section>
+
+<section class="day price" id="price" data-t="9"><div class="wrap"><h2>What it costs</h2><div class="pr">
+<div><b>$1,480</b><h3>One night at the clinic</h3><p>Room, dinner, breakfast, the full recording and an hour with a doctor the same morning. A written report follows within three days.</p></div>
+<div><b>$290</b><h3>One night at home</h3><p>We post you a small recorder for breathing and pulse. You talk to a doctor by video. If it isn’t enough, the price comes off a clinic night.</p></div></div></div></section>
+
+<section class="day ask" id="ask" data-t="10"><div class="wrap"><h2>People ask us</h2><div>
+<details><summary>What if I can’t sleep at the clinic?</summary><p>Most people sleep a little worse in a new bed, and we expect that. A few hours are usually enough to see a pattern. If they aren’t, the second night is free.</p></details>
+<details><summary>Is someone watching me?</summary><p>There is a camera for safety and for movements during sleep. The technician sees it, the recording belongs to your medical file, and you can ask us to delete the video.</p></details>
+<details><summary>Can I take my usual medicine?</summary><p>Tell us what you take when you book. Don’t stop anything on your own before the night.</p></details>
+<details><summary>Can my partner stay?</summary><p>Yes, in the room next to yours. Partners often know more about the snoring than the patient does.</p></details>
+</div></div></section>
+
+<section class="book full" id="book" data-t="22.6667"><img class="bg" src="img/evening.webp" alt="" width="1536" height="1024" loading="lazy">
+<div class="panel"><h2 id="b-h">Choose your night</h2><p id="b-p">Two weeks ahead, with the moon you would sleep under.</p>
+<form id="f" novalidate><fieldset><legend class="vh">Night</legend><div id="moons"></div></fieldset>
+<div class="ln"><label for="mail" class="vh">Email</label><input id="mail" type="email" placeholder="Your email" autocomplete="email"><button class="btn">Book this night</button></div><p id="msg" role="status"></p></form></div></section>
+</main>
+<footer><p>Eiderwell is a concept by SFX Design Studio, not a real clinic. Prices, people and times are invented, the photos are AI-generated and the form sends nothing. This page is not medical advice. If you stop breathing in your sleep or fall asleep while driving, see a doctor.</p></footer>
+<script type="module" src="app.js"></script></body></html>
